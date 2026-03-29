@@ -1,0 +1,14 @@
+{
+  "name": "exp-4a-postlab-2",
+  "version": "1.0.0",
+  "description": "Express server rendering a student profile with EJS",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^8.0.2",
+    "ejs": "^3.1.10",
+    "express": "^4.18.4"
+  }
+}
